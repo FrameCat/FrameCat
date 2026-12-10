@@ -22,7 +22,6 @@
 
 <a href="https://framecat.github.io/"><img src="https://img.shields.io/badge/Portfolio-framecat.github.io-E96D46?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://framecatgames.itch.io/shift"><img src="https://img.shields.io/badge/Play_Shift-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Shift on itch.io"></a>
-<a href="https://www.youtube.com/@FrameCat_Games"><img src="https://img.shields.io/badge/YouTube-@FrameCat__Games-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="mailto:framecatgames@gmail.com"><img src="https://img.shields.io/badge/Email-framecatgames@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
@@ -152,7 +151,7 @@ Shift is my first video game prototype: a pretty minimalist project with 5 short
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FrameCat/FrameCat.github.io/main/assets/brand/framecat-mark-256.png" width="72" alt="FrameCat logo">
+<img src="https://raw.githubusercontent.com/FrameCat/FrameCat.github.io/main/assets/brand/framecat-avatar.webp" width="72" alt="FrameCat logo">
 
 <i>Creating games, one idea at a time.</i>
 
