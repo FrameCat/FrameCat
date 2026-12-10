@@ -22,7 +22,6 @@
 
 <a href="https://framecat.github.io/"><img src="https://img.shields.io/badge/Portfolio-framecat.github.io-E96D46?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://framecatgames.itch.io/shift"><img src="https://img.shields.io/badge/Play_Shift-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Shift on itch.io"></a>
-<a href="mailto:framecatgames@gmail.com"><img src="https://img.shields.io/badge/Email-framecatgames@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
