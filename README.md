@@ -39,7 +39,7 @@
     <td width="28%" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/FrameCat/FrameCat.github.io/main/assets/brand/framecat-avatar.webp" width="190" alt="FrameCat Games logo">
       <br>
-      <sub><b>FrameCat Games</b><br>Colombia 🇨🇴</sub>
+      <sub><b>FrameCat Games</b><br>Colombia</sub>
     </td>
   </tr>
 </table>
