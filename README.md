@@ -5,9 +5,9 @@
 <br>
 <br>
 
-<h1>Hi, I'm FrameCat 🐈‍⬛</h1>
+<h1>FrameCat</h1>
 
-**One cat making small games in Unity.**
+**Independent Developer**
 
 <br>
 
@@ -27,14 +27,14 @@
 
 ---
 
-## 🐈‍⬛ About me
+## About me
 
 <table>
   <tr>
     <td width="72%" valign="top">
-      <p>I've always been passionate about video games and programming in general. I have always been fascinated by computers and technology, and recently I decided to seriously start developing projects.</p>
-      <p>FrameCat is just me, so I end up doing all of it: <b>the levels, the C#, the colors, and then fixing what I broke</b>. <b>Shift</b> is the first thing I've finished. I'm still learning, and I'd rather show a small game that works than keep promising a big one.</p>
-      <p>I hope your support by just reading this motivates me a lot to continue on this path, so thank you very much! 🧡</p>
+<p>Soy un desarrollador independiente y también algo nuevo en la programación, pero te aseguro que todo lo que hago es con el mayor esfuerzo</p>
+<p>El nombre de FrameCat es curioso porque se me ocurrio porque me gustan los gatos y el frame por las computadoras... entiendes? ... no me raye demasiado la cabeza sinceramente... </b>. <b>Shift</b> Hasta ahora solo cuenta con un juego hecho en unity bastante simple, pero estoy trabajando en cosas mucho mas grandes asi que esperaralas pronto!</p>
+      <p>I hope your support by just reading this motivates me a lot to continue on this path, so thank you very much!</p>
     </td>
     <td width="28%" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/FrameCat/FrameCat.github.io/main/assets/brand/framecat-avatar.webp" width="190" alt="FrameCat Games logo">
@@ -44,7 +44,7 @@
   </tr>
 </table>
 
-## 🛠️ What I do
+## What I do
 
 <table>
   <tr>
